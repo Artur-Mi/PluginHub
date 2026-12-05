@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- New GUID (PowerShell: [guid]::NewGuid()). Never change it after release. -->
+  <Id>00000000-0000-0000-0000-000000000000</Id>
+
+  <!-- GitHub repository as owner/repo -->
+  <RepoId>Artur-Mi/YourPluginRepo</RepoId>
+
+  <FriendlyName>Your Plugin Name</FriendlyName>
+  <Author>Artur-Mi</Author>
+  <Tooltip>Short description shown in the plugin list.</Tooltip>
+  <Description>Longer description shown in the plugin details panel (1000 characters max).</Description>
+
+  <!-- Only .cs files under these folders are compiled -->
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+
+  <Hidden>false</Hidden>
+
+  <!-- Full lowercase commit hash Pulsar downloads and compiles -->
+  <Commit>0000000000000000000000000000000000000000</Commit>
+</PluginData>
