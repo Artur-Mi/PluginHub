@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Same Id as WaterModShader.xml in the plugin repo. Never change it. -->
+  <Id>7A196931-59BE-46C9-BC6E-8397651CF679</Id>
+
+  <RepoId>Artur-Mi/WaterMod-Shader</RepoId>
+
+  <FriendlyName>Water Mod Shader</FriendlyName>
+  <Author>Artur-Mi</Author>
+  <Tooltip>GPU-rendered sea for the Water Mod and Nascente</Tooltip>
+  <Description>Draws the Water Mod's sea, and Nascente's dynamic water, as a GPU water surface in the game's HDR pipeline, using the game's sun, shadows, image-based lighting and fog. The mods' splashes, bubbles and physics stay as they are.
+
+Build from the nascente-plan branch (work in progress).</Description>
+
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+
+  <Hidden>false</Hidden>
+
+  <!-- nascente-plan branch -->
+  <Commit>cc83a0bf0cda4404af8499aa6b2043b65d63775c</Commit>
+
+  <Asset Name="AssetFolder" Path="ClientPlugin/Shaders" />
+</PluginData>
